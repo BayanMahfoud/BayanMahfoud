@@ -69,7 +69,7 @@ The tools and topics listed here reflect active learning and working foundations
 
 I also write personal, intellectual, and exploratory Arabic articles about artificial intelligence, neuroscience, consciousness, technology, and emerging questions. These articles are written for non-specialist readers and express ideas, theories, reflections, and opinions; they are not scientific papers, experimental reports, or validated research results.
 
-- [Selected article](https://almaqala.blog/article/kotyzZyMrDC4bU3ARvgA)
+- [You Are Not the Only Conscious Being in This World — A Personal Theory of Consciousness, Life, and Death](https://almaqala.blog/article/kotyzZyMrDC4bU3ARvgA)
 
 ## Technical foundations
 
