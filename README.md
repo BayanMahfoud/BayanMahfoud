@@ -5,48 +5,39 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=900&height=44&lines=AI%20Student%20%7C%20Aspiring%20NeuroAI%20Researcher;Exploring%20Consciousness%20%26%20Disorders%20of%20Consciousness" alt="Research interests" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&pause=1200&color=2f81f7&center=true&vCenter=true&width=900&height=44&lines=Artificial%20Intelligence%20Undergraduate;Exploring%20NeuroAI%20%26%20Computational%20Neuroscience;Building%20Foundations%20for%20Future%20Research%20Projects" alt="Artificial Intelligence undergraduate exploring NeuroAI and computational neuroscience" />
 </p>
 
-Fourth-year undergraduate Artificial Intelligence student from Syria and founder and lead researcher of [MIND-B](https://mindb-qk5njhtw.manus.space/ ), a personal research laboratory I am building from the ground up.
+Fourth-year undergraduate student in Artificial Intelligence from Syria, building an interdisciplinary foundation for future research in NeuroAI and computational neuroscience.
 
 ## About me
 
-I am building a research foundation at the intersection of artificial intelligence, NeuroAI, consciousness, and computational neuroscience.
+My current learning path brings together four connected areas studied in parallel:
 
-My long-term research interest is the study of consciousness and disorders of consciousness, particularly how computational modelling, neural dynamics, and neural data analysis may help us understand conscious states and their disruption.
+- **Artificial Intelligence** — Python, machine learning, deep learning, neural networks, scientific computing, data analysis, and computational modelling.
+- **Advanced Mathematics** — linear algebra, calculus, probability, statistics, optimization, differential equations, dynamical systems, and signal analysis.
+- **Neuroscience** — neural systems, brain dynamics, cognition, perception, learning, memory, consciousness, neural measurement, and interpretation of neuroscientific evidence.
+- **Research Foundations** — literature search and critical reading, research-question formulation, hypothesis development, experimental design, quantitative reasoning, research ethics, scientific writing, data management, and reproducibility.
 
-I am currently at the literature-study, theory-development, and foundation-building stage. I am strengthening my background in neuroscience, neural dynamics, mathematical modelling, scientific Python, machine learning, neural signal processing, and reproducible research.
+These areas are not separate research projects. Together, they are the preparation I am developing before moving toward focused research projects.
 
-My current goal is not to present a premature solution. It is to understand the problem carefully: how brain states are studied, how disorders of consciousness are assessed, what computational and neural interventions have been explored, and which scientific questions remain open.
+My goal is to build the knowledge and working habits needed to formulate precise questions, design appropriate computational or empirical investigations, and interpret results responsibly.
 
-## MIND-B
+## Research interests
 
-[MIND-B](https://mindb-qk5njhtw.manus.space/ ) is a personal research laboratory led by one researcher. It documents a real path from learning and implementation to early computational experiments and, eventually, original research projects.
+My current interests include:
 
-The laboratory is currently in its foundation stage and is developing its first project. Its work is organized around research seasons, with each season focusing on a defined stage of learning, experimentation, review, or project development.
-
-This GitHub profile supports that process by hosting code, computational experiments, technical notes, and project files when they are ready to share. The laboratory page publishes major milestones, seasons, projects, and releases, while this profile documents the technical work behind them.
-
-An idea is not a hypothesis, and a hypothesis is not a result.
-
-## Current research direction
-
-I am currently studying the scientific literature on:
-
-- Consciousness and its neural correlates
+- NeuroAI
+- Computational neuroscience
+- Neural dynamics
+- Mathematical modelling
+- Consciousness science
 - Disorders of consciousness
-- Neural dynamics and large-scale brain networks
-- EEG and neural signal analysis
-- Computational modelling of brain states
-- NeuroAI and biologically inspired computation
-- Brain stimulation and neuromodulation
-- Adaptive and closed-loop neural interventions
-- Reproducible computational research
+- Neural data analysis
+- Machine learning for neuroscience
+- Reproducible research
 
-The specific intervention mechanism has not been defined. My current priority is to understand the problem deeply enough to formulate a precise, testable, and scientifically responsible research hypothesis.
-
-This profile does not present a clinical solution, treatment, or validated neural intervention.
+These are developing interests rather than claims of completed expertise or established research results.
 
 ## Current learning
 
@@ -62,33 +53,23 @@ I am currently strengthening my foundations in:
 - Git, GitHub, and reproducible research practices
 - Spiking neural networks and neuromorphic computing
 
-These represent active learning and working foundations, not a claim of completed expertise. I update them as I build and verify new skills through documented work.
+The tools and topics listed here reflect active learning and working foundations. They are updated as I apply them in documented coursework, exercises, and projects.
 
 ## Research principles
 
-- Distinguishing established evidence from working hypotheses
-- Separating computational results from clinical claims
+- Distinguishing established evidence from interpretation and hypothesis
+- Separating a computational result from a biological or clinical claim
 - Distinguishing ideas, hypotheses, experiments, and results
-- Documenting methods, limitations, and negative results
+- Documenting methods, limitations, uncertainty, and negative results
 - Using reproducible code and transparent documentation
-- Reading scientific literature carefully before making claims
-- Treating potential neural interventions as safety-critical research
+- Reading scientific literature critically before making claims
+- Treating neuroscience and potential neural interventions with appropriate ethical care
 
-## Collaboration interests
+## Accessible writing
 
-I am interested in learning from and eventually collaborating with researchers and students working in:
+I also write personal, intellectual, and exploratory Arabic articles about artificial intelligence, neuroscience, consciousness, technology, and emerging questions. These articles are written for non-specialist readers and express ideas, theories, reflections, and opinions; they are not scientific papers, experimental reports, or validated research results.
 
-- NeuroAI
-- Computational neuroscience
-- Consciousness science
-- Disorders of consciousness
-- EEG and brain-signal analysis
-- Neural dynamics
-- Neuromodulation
-- Mathematical modelling of brain networks
-- Machine learning for neuroscience
-
-At this stage, I am open to academic guidance, literature discussions, research-methodology feedback, and future collaborations as my technical foundation develops.
+- [Selected article](https://almaqala.blog/article/ADZ2Rh4BqFZpik5qFTGZ)
 
 ## Technical foundations
 
@@ -101,14 +82,11 @@ At this stage, I am open to academic guidance, literature discussions, research-
 - Git and GitHub
 - Jupyter
 
-The tools and technologies listed here reflect my current learning and working foundations. They will be updated as I use them in documented projects.
+## Connect
 
-## Selected writing
-
-I also write accessible Arabic articles about artificial intelligence, neuroscience, consciousness, and emerging research questions.
-
-These articles are educational and exploratory. They are not substitutes for peer-reviewed research, medical advice, or clinical evidence.
-
+- [LinkedIn](https://www.linkedin.com/in/bayan-m-mahfoud-a138b238a/)
+- [ORCID](https://orcid.org/0009-0001-2837-3322)
+- [Kaggle](https://www.kaggle.com/aionstreet)
 - [Could Artificial Intelligence Help Restore Consciousness in Patients with Disorders of Consciousness?](https://almaqala.blog/article/ADZ2Rh4BqFZpik5qFTGZ )
 
 ## Links
