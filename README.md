@@ -69,7 +69,7 @@ The tools and topics listed here reflect active learning and working foundations
 
 I also write personal, intellectual, and exploratory Arabic articles about artificial intelligence, neuroscience, consciousness, technology, and emerging questions. These articles are written for non-specialist readers and express ideas, theories, reflections, and opinions; they are not scientific papers, experimental reports, or validated research results.
 
-- [Selected article](https://almaqala.blog/article/ADZ2Rh4BqFZpik5qFTGZ)
+- [Selected article](https://almaqala.blog/article/kotyzZyMrDC4bU3ARvgA)
 
 ## Technical foundations
 
@@ -87,11 +87,9 @@ I also write personal, intellectual, and exploratory Arabic articles about artif
 - [LinkedIn](https://www.linkedin.com/in/bayan-m-mahfoud-a138b238a/)
 - [ORCID](https://orcid.org/0009-0001-2837-3322)
 - [Kaggle](https://www.kaggle.com/aionstreet)
-- [Could Artificial Intelligence Help Restore Consciousness in Patients with Disorders of Consciousness?](https://almaqala.blog/article/ADZ2Rh4BqFZpik5qFTGZ )
+- [Almaqala](https://almaqala.blog/author/@bayan%20ai)
 
 ## Links
-
-- [MIND-B website](https://mindb-qk5njhtw.manus.space/ )
 - [LinkedIn](https://www.linkedin.com/in/bayan-m-mahfoud-a138b238a/ )
 - [ORCID](https://orcid.org/0009-0001-2837-3322 )
 - [Kaggle](https://www.kaggle.com/aionstreet )
