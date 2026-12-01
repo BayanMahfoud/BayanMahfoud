@@ -6,7 +6,7 @@ I'm rebuilding my foundations in mathematics, neuroscience, AI and research meth
 
 ## Start here
 
-- **[Status ledger]([ADD-LEDGER-LINK-HERE](https://bayanmahfoud.github.io/BayanMahfoud/))**: every skill I'm learning, its honest status, and the proof behind it.
+- **[Status ledger](ADD-LEDGER-LINK-HERE](https://bayanmahfoud.github.io/BayanMahfoud/)**: every skill I'm learning, its honest status, and the proof behind it.
 - **[Learning log](https://github.com/BayanMahfoud/learning-log)**: a daily record of what I study, what I didn't understand, and what I got wrong.
 
 ## How to read my work
