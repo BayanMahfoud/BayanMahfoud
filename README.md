@@ -1,82 +1,160 @@
-# Bayan Mahfoud
+<div align="center">
 
-Fourth-year undergraduate student in Artificial Intelligence at the University of Latakia, Syria, building toward consciousness research.
+# BAYAN MAHFOUD
 
-I'm rebuilding my foundations in mathematics, neuroscience, AI and research methods from zero, and documenting it in public, with proof for every claim.
+### Undergraduate Artificial Intelligence Student
+### Building toward **AI for Multiscale Neuroscience & Biology**
+
+<br>
+
+[![Website](https://img.shields.io/badge/Website-Status%20Ledger-1f2937?style=flat-square&logo=googlechrome&logoColor=white)](https://bayanmahfoud.github.io/BayanMahfoud/)
+[![Substack](https://img.shields.io/badge/Substack-Field%20Notes-ff6719?style=flat-square&logo=substack&logoColor=white)](https://substack.com/@bayanmahfoud)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bayan-m-mahfoud-a138b238a/)
+
+</div>
+
+---
+
+> **The Multiscale Build**  
+> Making the construction of scientific capability visible — one concept, one experiment, one failure, and one better question at a time.
 
 ## Start here
 
-- **[Status ledger](https://bayanmahfoud.github.io/BayanMahfoud/)**: every skill I'm learning, its honest status, and the proof behind it.
-- **[Learning log](https://github.com/BayanMahfoud/learning-log)**: a daily record of what I study, what I didn't understand, and what I got wrong.
+- **[Status Ledger](https://bayanmahfoud.github.io/BayanMahfoud/)** — the current state of my learning, with evidence instead of inflated labels.
+- **[Learning Log](https://github.com/BayanMahfoud/learning-log)** — a daily record of what I study, what I misunderstand, what I test, and what changes.
+- **[Substack](https://substack.com/@bayanmahfoud)** — longer reflections and carefully developed questions.
+
+## Who I am
+
+I’m Bayan Mahfoud, an undergraduate Artificial Intelligence student at the University of Latakia, Syria.
+
+I am building toward a long-term research direction in **AI for multiscale neuroscience and biology**, with particular interest in:
+
+- neural activity modeling;
+- molecular perturbation modeling;
+- multimodal biological data;
+- biological systems described across different scales; and
+- preclinical neurotechnology and neural interventions.
+
+I am not presenting myself as a finished researcher or an independent expert. This profile documents the foundations, experiments, tools, corrections, and research questions through which I am building toward that direction.
+
+## The direction
+
+```text
+Artificial Intelligence
+        +
+Mathematics, statistics & dynamical systems
+        +
+Neuroscience and biological measurement
+        +
+Research practice, reproducibility & scientific judgment
+        ↓
+AI for multiscale neuroscience and biology
+```
+
+The objective is not to collect disconnected tools. It is to develop enough understanding to formulate precise questions, build appropriate computational investigations, interpret results responsibly, and recognize the limits of what a model can claim about a biological system.
+
+## What I am building
+
+### 1. Foundations
+
+Python, scientific computing, data analysis, machine learning, deep learning, linear algebra, calculus, probability, statistics, optimization, differential equations, dynamical systems, and signal analysis.
+
+### 2. Biological and neural understanding
+
+Neural systems, neural dynamics, neural measurement, biological organization across scales, molecular mechanisms, multimodal biological data, cognition, and the limits of interpreting biological signals.
+
+### 3. Research capability
+
+Literature search, critical reading, research-question formulation, hypothesis design, experimental reasoning, quantitative analysis, scientific writing, data management, reproducibility, and research ethics.
+
+### 4. Visible work
+
+Small implementations, replications, visual explanations, tool audits, failure reports, research notes, and projects that show what I can currently explain and reproduce.
+
+These are **directions and active areas of development**, not a list of completed expertise.
 
 ## How to read my work
 
-Every skill has one of five statuses:
+This profile follows a **Status Ledger** rather than a conventional skills list.
 
-1. Currently learning
-2. Building foundations in
-3. Familiar with
-4. Practicing
-5. Developing experience in
+A topic moves forward only when there is evidence: code I can inspect, an explanation I can give, a result I can reproduce, or a limitation I can state clearly.
 
-A status changes only when there is proof: code, notes, or a replication. Code written by an AI tool doesn't count as my skill until I can rebuild and explain it without the tool. If a skill has no proof, its status stays where it is, and anything not listed in the ledger is not claimed.
+I distinguish between:
 
-The narration in my videos is an AI voice. The learning, the code and the mistakes are mine.
+- **currently learning** — the material is active and incomplete;
+- **building foundations in** — the core ideas are being reconstructed;
+- **familiar with** — I can explain the main concepts and vocabulary;
+- **practicing** — I can apply the ideas in bounded work; and
+- **developing experience in** — repeated work is producing better judgment.
 
-## Learning path
-
-Four connected areas, studied in parallel. They are the preparation I am developing before moving toward focused research projects, not research projects themselves.
-
-- **Artificial Intelligence**: Python, machine learning, deep learning, neural networks, scientific computing, data analysis, and computational modelling.
-- **Advanced Mathematics**: linear algebra, calculus, probability, statistics, optimization, differential equations, dynamical systems, and signal analysis.
-- **Neuroscience**: neural systems, brain dynamics, cognition, perception, learning, memory, consciousness, neural measurement, and interpretation of neuroscientific evidence.
-- **Research Foundations**: literature search and critical reading, research-question formulation, hypothesis development, experimental design, quantitative reasoning, research ethics, scientific writing, data management, and reproducibility.
-
-This is the plan, not a list of achieved skills. The current status of each item is in the ledger.
-
-My goal is to build the knowledge and working habits needed to formulate precise questions, design appropriate computational or empirical investigations, and interpret results responsibly.
-
-## Research interests
-
-- NeuroAI
-- Computational neuroscience
-- Neural dynamics
-- Mathematical modelling
-- Consciousness science
-- Disorders of consciousness
-- Neural data analysis
-- Machine learning for neuroscience
-- Reproducible research
-
-These are developing interests, not claims of completed expertise or established research results.
+AI-generated code is not automatically evidence of my skill. If a tool writes something for me, I treat it as a draft until I can understand it, test it, explain it, and rebuild the relevant part myself.
 
 ## Research principles
 
-- Distinguishing established evidence from interpretation and hypothesis
-- Labeling claims by strength of evidence: established, well-supported, speculative, or open question
-- Separating a computational result from a biological or clinical claim
-- Distinguishing ideas, hypotheses, experiments, and results
-- Documenting methods, limitations, uncertainty, and negative results
-- Using reproducible code and transparent documentation
-- Reading scientific literature critically before making claims
-- Treating neuroscience and potential neural interventions with appropriate ethical care
+- Separate established evidence, interpretation, hypothesis, and open question.
+- Distinguish a computational result from a biological or clinical claim.
+- Treat a working model as evidence about a defined task, not proof that the underlying biology has been explained.
+- Document assumptions, methods, limitations, uncertainty, and negative results.
+- Prefer reproducible work over impressive-looking output.
+- Read the relevant literature before presenting a claim as established.
+- Use modern AI tools to accelerate investigation, not to outsource scientific judgment.
+- Treat neuroscience, biological intervention, and preclinical technology with appropriate ethical care.
 
-## Writing (Arabic)
+## The public build
 
-I also write personal, exploratory essays in Arabic about artificial intelligence, neuroscience, consciousness, technology, and emerging questions, for non-specialist readers. They express ideas, theories, reflections, and opinions. They are not scientific papers, experimental reports, or validated research results.
+My work is documented in public because the process contains useful information too:
 
-- [Exploratory essay on how consciousness might be defined](https://almaqala.blog/article/kotyzZyMrDC4bU3ARvgA) (personal opinion, speculative)
+```text
+study
+  → attempt
+    → evidence
+      → correction
+        → clearer question
+          → next build
+```
 
-## Find me
+The mistakes are not presented as achievements. They are recorded because they show where the reasoning changed.
 
+The narration in my videos uses a consistent AI voice. The study, code, experiments, editorial decisions, and mistakes are mine.
+
+## Selected spaces
+
+- [Website — Status Ledger](https://bayanmahfoud.github.io/BayanMahfoud/)
+- [Learning Log](https://github.com/BayanMahfoud/learning-log)
+- [Substack — Field Notes](https://substack.com/@bayanmahfoud)
 - [LinkedIn](https://www.linkedin.com/in/bayan-m-mahfoud-a138b238a/)
 - [ORCID](https://orcid.org/0009-0001-2837-3322)
 - [Kaggle](https://www.kaggle.com/aionstreet)
-- [Almaqala](https://almaqala.blog/author/@bayan%20ai)
+- [Almaqala — Arabic Essays](https://almaqala.blog/author/@bayan%20ai)
 
-<!-- Remove the comment marks around each line once the account is live and the link is ready:
-- [YouTube](ADD-LINK)
-- [X](ADD-LINK)
-- [Bluesky](ADD-LINK)
-- [Instagram](ADD-LINK)
+## Writing in Arabic
+
+I also write exploratory Arabic essays about artificial intelligence, neuroscience, consciousness, technology, and emerging questions for non-specialist readers.
+
+These essays are personal and exploratory. They are not scientific papers, experimental reports, validated research results, or claims of completed expertise.
+
+- [How might consciousness be defined?](https://almaqala.blog/article/kotyzZyMrDC4bU3ARvgA) — personal and speculative essay
+
+## Current status
+
+```text
+Status: Building foundations
+Direction: AI for Multiscale Neuroscience & Biology
+Mode: Independent undergraduate learning
+Method: Study → build → test → document → revise
+```
+
+<div align="center">
+
+### The work is still being built.
+### The record is part of the work.
+
+</div>
+
+<!-- Add verified links only when the accounts are live:
+- YouTube: ADD_VERIFIED_LINK
+- X: ADD_VERIFIED_LINK
+- Bluesky: ADD_VERIFIED_LINK
+- Instagram: ADD_VERIFIED_LINK
 -->
