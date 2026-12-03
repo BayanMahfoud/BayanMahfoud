@@ -2,35 +2,94 @@
 
 # BAYAN MAHFOUD
 
-**Undergraduate Artificial Intelligence Student**  
-**Building toward AI for Multiscale Neuroscience & Biology**
+### Undergraduate Artificial Intelligence Student
+### Building toward **AI for Multiscale Neuroscience & Biology**
 
 <br>
 
 <a href="https://bayanmahfoud.github.io/BayanMahfoud/">
-  <img src="https://img.shields.io/badge/STATUS%20LEDGER-visit-20252f?style=for-the-badge&labelColor=111827" alt="Status Ledger">
+  <img src="https://img.shields.io/badge/OPEN_STATUS_LEDGER-20252f?style=for-the-badge&logo=github&logoColor=white" alt="Open Status Ledger">
 </a>
 <a href="https://substack.com/@bayanmahfoud">
-  <img src="https://img.shields.io/badge/SUBSTACK-field%20notes-ff6719?style=for-the-badge&labelColor=111827" alt="Substack">
+  <img src="https://img.shields.io/badge/READ_FIELD_NOTES-ff6719?style=for-the-badge&logo=substack&logoColor=white" alt="Read Field Notes">
 </a>
 <a href="https://orcid.org/0009-0001-2837-3322">
-  <img src="https://img.shields.io/badge/ORCID-research%20identity-a6ce39?style=for-the-badge&labelColor=111827" alt="ORCID">
+  <img src="https://img.shields.io/badge/VIEW_ORCID_RECORD-a6ce39?style=for-the-badge&logo=orcid&logoColor=white" alt="View ORCID record">
 </a>
+
+<br><br>
+
+<sub>AI foundations · neural activity · molecular perturbations · multimodal biology · preclinical neurotechnology</sub>
 
 </div>
 
 ---
 
-> **The Multiscale Build**  
+> ## The Multiscale Build
 > A public record of building the foundations, judgment, and working habits required for serious AI research in biological systems.
 
-## Start here
+## Navigate the work
 
-| | What you will find |
-|---|---|
-| **[Status Ledger](https://bayanmahfoud.github.io/BayanMahfoud/)** | Current learning status, evidence, gates, and honest limits. |
-| **[Substack](https://substack.com/@bayanmahfoud)** | Longer field notes, questions, and developing interpretations. |
-| **[GitHub profile](https://github.com/BayanMahfoud)** | Code, documentation, experiments, and research-facing work. |
+<div align="center">
+
+### Primary hub
+
+<a href="https://bayanmahfoud.github.io/BayanMahfoud/">
+  <img src="https://img.shields.io/badge/WEBSITE-Status%20Ledger-20252f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website — Status Ledger">
+</a>
+<a href="https://substack.com/@bayanmahfoud">
+  <img src="https://img.shields.io/badge/SUBSTACK-Field%20Notes-ff6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack — Field Notes">
+</a>
+
+<br>
+
+### Research identity
+
+<a href="https://orcid.org/0009-0001-2837-3322">
+  <img src="https://img.shields.io/badge/ORCID-0009--0001--2837--3322-a6ce39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID profile">
+</a>
+<a href="https://www.linkedin.com/in/bayan-m-mahfoud-a138b238a/">
+  <img src="https://img.shields.io/badge/LINKEDIN-Professional%20profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile">
+</a>
+<a href="https://github.com/BayanMahfoud">
+  <img src="https://img.shields.io/badge/GITHUB-Code%20and%20projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile">
+</a>
+
+<br>
+
+### Public documentation
+
+<a href="https://www.youtube.com/channel/UC5endIidEfyu-rl_WMC-Cbg">
+  <img src="https://img.shields.io/badge/YOUTUBE-Video%20documentation-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube channel">
+</a>
+<a href="https://x.com/BayanMahfoud">
+  <img src="https://img.shields.io/badge/X-Research%20signals-000000?style=for-the-badge&logo=x&logoColor=white" alt="X profile">
+</a>
+<a href="https://bsky.app/profile/bayan-mahfoud.bsky.social">
+  <img src="https://img.shields.io/badge/BLUESKY-Research%20conversation-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky profile">
+</a>
+<a href="https://www.instagram.com/b.a.y.a.n_m.a.h.f.o.u.d/">
+  <img src="https://img.shields.io/badge/INSTAGRAM-Visual%20documentation-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram profile">
+</a>
+<a href="https://www.tiktok.com/@bayan.mahfoud">
+  <img src="https://img.shields.io/badge/TIKTOK-Short%20video%20notes-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok profile">
+</a>
+
+<br>
+
+### Technical spaces
+
+<a href="https://www.kaggle.com/aionstreet">
+  <img src="https://img.shields.io/badge/KAGGLE-Data%20and%20experiments-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle profile">
+</a>
+<a href="https://codeforces.com/profile/Bayan.M.Mahfoud">
+  <img src="https://img.shields.io/badge/CODEFORCES-Problem%20solving-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces profile">
+</a>
+<a href="https://almaqala.blog/author/@bayan%20ai">
+  <img src="https://img.shields.io/badge/ALMAQALA-Arabic%20essays-6B4FBB?style=for-the-badge&logoColor=white" alt="Almaqala essays">
+</a>
+
+</div>
 
 ## Position
 
@@ -46,7 +105,7 @@ I am building toward a long-term research direction in **AI for multiscale neuro
 
 I am not presenting myself as a finished researcher or an independent expert. This profile records the process of becoming capable of asking better questions, building defensible computational investigations, and interpreting results without claiming more than the evidence supports.
 
-## The research direction
+## Research direction
 
 ```text
 AI and scientific computing
@@ -68,25 +127,17 @@ The aim is not to collect disconnected tools. The aim is to understand enough of
 - what evidence is still missing; and
 - how a question can become more precise through testing.
 
-## What I am building now
+## What I am building
 
-### Foundations
+| Area | Current direction |
+|---|---|
+| **AI foundations** | Python, scientific computing, data analysis, machine learning, and deep learning. |
+| **Mathematical foundations** | Linear algebra, calculus, probability, statistics, optimization, dynamical systems, and signal analysis. |
+| **Neuroscience & biology** | Neural systems, neural dynamics, neural measurement, molecular mechanisms, and biological organization across scales. |
+| **Research capability** | Literature reading, question formulation, experimental reasoning, quantitative analysis, reproducibility, and scientific writing. |
+| **Visible evidence** | Small implementations, replications, visual explanations, tool audits, failure reports, and research notes. |
 
-Python, scientific computing, data analysis, machine learning, deep learning, linear algebra, calculus, probability, statistics, optimization, differential equations, dynamical systems, and signal analysis.
-
-### Biological understanding
-
-Neural systems, neural dynamics, neural measurement, biological organization across scales, molecular mechanisms, multimodal biological data, and the limits of interpreting biological signals.
-
-### Research capability
-
-Critical literature reading, research-question formulation, hypothesis design, experimental reasoning, quantitative analysis, scientific writing, data management, reproducibility, and research ethics.
-
-### Evidence of progress
-
-Small implementations, replications, visual explanations, tool audits, failure reports, research notes, and projects that show what I can currently explain, test, reproduce, and improve.
-
-These are **active directions**, not a list of completed expertise.
+These are active directions, not a list of completed expertise.
 
 ## How to read this profile
 
@@ -147,25 +198,6 @@ mode: independent undergraduate learning
 method: study → build → test → document → revise
 claims: limited to demonstrated evidence
 ```
-
-## Find me
-
-<div align="center">
-
-[Website](https://bayanmahfoud.github.io/BayanMahfoud/) ·
-[Substack](https://substack.com/@bayanmahfoud) ·
-[LinkedIn](https://www.linkedin.com/in/bayan-m-mahfoud-a138b238a/) ·
-[ORCID](https://orcid.org/0009-0001-2837-3322) ·
-[Kaggle](https://www.kaggle.com/aionstreet) ·
-[Codeforces](https://codeforces.com/profile/Bayan.M.Mahfoud)
-
-[YouTube](https://www.youtube.com/channel/UC5endIidEfyu-rl_WMC-Cbg) ·
-[X](https://x.com/BayanMahfoud) ·
-[Bluesky](https://bsky.app/profile/bayan-mahfoud.bsky.social) ·
-[Instagram](https://www.instagram.com/b.a.y.a.n_m.a.h.f.o.u.d/) ·
-[TikTok](https://www.tiktok.com/@bayan.mahfoud)
-
-</div>
 
 ---
 
