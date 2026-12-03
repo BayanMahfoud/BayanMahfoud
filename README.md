@@ -37,7 +37,7 @@
 <a href="https://bayanmahfoud.github.io/BayanMahfoud/">
   <img src="https://img.shields.io/badge/WEBSITE-Status%20Ledger-20252f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website — Status Ledger">
 </a>
-<a href="https://substack.com/@bayanmahfoud">
+<a href="https://bayanmmahfoud.substack.com/">
   <img src="https://img.shields.io/badge/SUBSTACK-Field%20Notes-ff6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack — Field Notes">
 </a>
 
@@ -81,9 +81,6 @@
 
 <a href="https://www.kaggle.com/aionstreet">
   <img src="https://img.shields.io/badge/KAGGLE-Data%20and%20experiments-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle profile">
-</a>
-<a href="https://codeforces.com/profile/Bayan.M.Mahfoud">
-  <img src="https://img.shields.io/badge/CODEFORCES-Problem%20solving-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces profile">
 </a>
 <a href="https://almaqala.blog/author/@bayan%20ai">
   <img src="https://img.shields.io/badge/ALMAQALA-Arabic%20essays-6B4FBB?style=for-the-badge&logoColor=white" alt="Almaqala essays">
