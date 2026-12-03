@@ -7,19 +7,7 @@
 
 <br>
 
-<a href="https://bayanmahfoud.github.io/BayanMahfoud/">
-  <img src="https://img.shields.io/badge/OPEN_STATUS_LEDGER-20252f?style=for-the-badge&logo=github&logoColor=white" alt="Open Status Ledger">
-</a>
-<a href="https://substack.com/@bayanmahfoud">
-  <img src="https://img.shields.io/badge/READ_FIELD_NOTES-ff6719?style=for-the-badge&logo=substack&logoColor=white" alt="Read Field Notes">
-</a>
-<a href="https://orcid.org/0009-0001-2837-3322">
-  <img src="https://img.shields.io/badge/VIEW_ORCID_RECORD-a6ce39?style=for-the-badge&logo=orcid&logoColor=white" alt="View ORCID record">
-</a>
-
-<br><br>
-
-<sub>AI foundations · neural activity · molecular perturbations · multimodal biology · preclinical neurotechnology</sub>
+<sub>Neural activity · molecular perturbations · multimodal biology · preclinical neurotechnology</sub>
 
 </div>
 
@@ -28,65 +16,120 @@
 > ## The Multiscale Build
 > A public record of building the foundations, judgment, and working habits required for serious AI research in biological systems.
 
-## Navigate the work
+## Connect with the work
 
-<div align="center">
+The links below are the complete public-facing network for this direction. Each destination appears once, with one clear purpose.
 
-### Primary hub
-
+<table>
+<tr>
+<td align="center" width="33%">
+<br>
 <a href="https://bayanmahfoud.github.io/BayanMahfoud/">
-  <img src="https://img.shields.io/badge/WEBSITE-Status%20Ledger-20252f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website — Status Ledger">
+<img src="https://img.shields.io/badge/WEBSITE-STATUS%20LEDGER-20252f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website — Status Ledger">
 </a>
-<a href="https://bayanmmahfoud.substack.com/">
-  <img src="https://img.shields.io/badge/SUBSTACK-Field%20Notes-ff6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack — Field Notes">
-</a>
-
+<br><br>
+<b>Website</b><br>
+<sub>The central map of the learning path, evidence, and current status.</sub>
+<br><br>
+</td>
+<td align="center" width="33%">
 <br>
-
-### Research identity
-
-<a href="https://orcid.org/0009-0001-2837-3322">
-  <img src="https://img.shields.io/badge/ORCID-0009--0001--2837--3322-a6ce39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID profile">
+<a href="https://substack.com/@bayanmahfoud">
+<img src="https://img.shields.io/badge/SUBSTACK-FIELD%20NOTES-ff6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack — Field Notes">
 </a>
+<br><br>
+<b>Substack</b><br>
+<sub>Longer reflections, questions, and developing interpretations.</sub>
+<br><br>
+</td>
+<td align="center" width="33%">
+<br>
 <a href="https://www.linkedin.com/in/bayan-m-mahfoud-a138b238a/">
-  <img src="https://img.shields.io/badge/LINKEDIN-Professional%20profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile">
+<img src="https://img.shields.io/badge/LINKEDIN-PROFESSIONAL%20PROFILE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Professional profile">
 </a>
-<a href="https://github.com/BayanMahfoud">
-  <img src="https://img.shields.io/badge/GITHUB-Code%20and%20projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile">
-</a>
-
+<br><br>
+<b>LinkedIn</b><br>
+<sub>Academic direction, professional context, and future opportunities.</sub>
+<br><br>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
 <br>
-
-### Public documentation
-
 <a href="https://www.youtube.com/channel/UC5endIidEfyu-rl_WMC-Cbg">
-  <img src="https://img.shields.io/badge/YOUTUBE-Video%20documentation-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube channel">
+<img src="https://img.shields.io/badge/YOUTUBE-VIDEO%20DOCUMENTATION-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube — Video documentation">
 </a>
-<a href="https://x.com/BayanMahfoud">
-  <img src="https://img.shields.io/badge/X-Research%20signals-000000?style=for-the-badge&logo=x&logoColor=white" alt="X profile">
-</a>
-<a href="https://bsky.app/profile/bayan-mahfoud.bsky.social">
-  <img src="https://img.shields.io/badge/BLUESKY-Research%20conversation-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky profile">
-</a>
-<a href="https://www.instagram.com/b.a.y.a.n_m.a.h.f.o.u.d/">
-  <img src="https://img.shields.io/badge/INSTAGRAM-Visual%20documentation-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram profile">
-</a>
-<a href="https://www.tiktok.com/@bayan.mahfoud">
-  <img src="https://img.shields.io/badge/TIKTOK-Short%20video%20notes-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok profile">
-</a>
-
+<br><br>
+<b>YouTube</b><br>
+<sub>Long-form investigations and visible learning processes.</sub>
+<br><br>
+</td>
+<td align="center" width="33%">
 <br>
-
-### Technical spaces
-
+<a href="https://x.com/BayanMahfoud">
+<img src="https://img.shields.io/badge/X-RESEARCH%20SIGNALS-000000?style=for-the-badge&logo=x&logoColor=white" alt="X — Research signals">
+</a>
+<br><br>
+<b>X</b><br>
+<sub>Fast observations, questions, and research signals.</sub>
+<br><br>
+</td>
+<td align="center" width="33%">
+<br>
+<a href="https://bsky.app/profile/bayan-mahfoud.bsky.social">
+<img src="https://img.shields.io/badge/BLUESKY-OPEN%20RESEARCH%20CONVERSATION-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky — Open research conversation">
+</a>
+<br><br>
+<b>Bluesky</b><br>
+<sub>Open scientific conversation and method-focused discussion.</sub>
+<br><br>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+<br>
+<a href="https://www.instagram.com/b.a.y.a.n_m.a.h.f.o.u.d/">
+<img src="https://img.shields.io/badge/INSTAGRAM-VISUAL%20DOCUMENTATION-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram — Visual documentation">
+</a>
+<br><br>
+<b>Instagram</b><br>
+<sub>Reels-first visual notes from the daily build.</sub>
+<br><br>
+</td>
+<td align="center" width="33%">
+<br>
+<a href="https://www.tiktok.com/@bayan.mahfoud">
+<img src="https://img.shields.io/badge/TIKTOK-SHORT%20VIDEO%20NOTES-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok — Short video notes">
+</a>
+<br><br>
+<b>TikTok</b><br>
+<sub>Short-form discovery through visible work and questions.</sub>
+<br><br>
+</td>
+<td align="center" width="33%">
+<br>
 <a href="https://www.kaggle.com/aionstreet">
-  <img src="https://img.shields.io/badge/KAGGLE-Data%20and%20experiments-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle profile">
+<img src="https://img.shields.io/badge/KAGGLE-DATA%20AND%20EXPERIMENTS-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle — Data and experiments">
 </a>
-<a href="https://almaqala.blog/author/@bayan%20ai">
-  <img src="https://img.shields.io/badge/ALMAQALA-Arabic%20essays-6B4FBB?style=for-the-badge&logoColor=white" alt="Almaqala essays">
+<br><br>
+<b>Kaggle</b><br>
+<sub>Data practice, experiments, and computational exploration.</sub>
+<br><br>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="3">
+<br><br>
+<a href="https://orcid.org/0009-0001-2837-3322">
+<img src="https://img.shields.io/badge/ORCID-RESEARCH%20IDENTITY-a6ce39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID — Research identity">
 </a>
-
-</div>
+<br><br>
+<b>ORCID</b><br>
+<sub>Persistent research identity and academic record.</sub>
+<br><br>
+</td>
+</tr>
+</table>
 
 ## Position
 
@@ -136,9 +179,9 @@ The aim is not to collect disconnected tools. The aim is to understand enough of
 
 These are active directions, not a list of completed expertise.
 
-## How to read this profile
+## The evidence standard
 
-The profile is connected to a **Status Ledger**, not a conventional list of inflated skills.
+This profile is connected to a **Status Ledger**, not a conventional list of inflated skills.
 
 A topic moves forward only when there is evidence: code I can inspect, an explanation I can give, a result I can reproduce, or a limitation I can state clearly.
 
